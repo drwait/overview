@@ -23,6 +23,8 @@ With appointment sync, bookings made by phone or online go straight into the PVS
 - medatixx x2
 - Medical Office
 - DATA AL
+- Dampsoft DS-Win
+- LinuDent
 - CGM PRAXISTIMER, also for ALBIS, CGM M1 PRO, MEDISTAR and TURBOMED
 
 Many other systems connect through GDT or VDDS-media. The [full list of PVS connections](https://www.drwait.de/d/docs/pvs-verbindungen) shows what each system supports.
